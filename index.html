@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>کلاس بازیگری کودک و نوجوان | آموزشگاه نغمه</title>
+<meta name="claude:search" content="An interactive tap-through poster for a children's and teenagers' acting class in Persian (right to left). Tap to zoom through a golden mirror into seven illustrated scenes, one for each class topic, ending with the contact details. Dark navy and gold look with smooth fly-through motion.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#0b0a14">
+<style>
+@font-face{font-family:'Lalezar';src:url('assets/fonts/Lalezar-Regular.ttf') format('truetype');font-display:swap}
+@font-face{font-family:'Vazirmatn';src:url('assets/fonts/Vazirmatn.ttf') format('truetype');font-weight:100 900;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html,body{background:#07060d}
+html{scroll-snap-type:y mandatory}
+html.js,html.js body{height:100%;overflow:hidden;overscroll-behavior:none;scroll-snap-type:none}
+body{background:radial-gradient(ellipse at 50% 40%,#17132b 0%,#07060d 70%);font-family:'Vazirmatn','Tahoma','Arial',sans-serif;direction:rtl}
+:root{--cream:#f7ecd6;--g1:#fff6da;--g2:#f6d98a;--g3:#d9a947;--g4:#99692a;--line:#e6bf6a}
+.stage{position:fixed;top:0;left:0;right:0;bottom:0;inset:0;overflow:hidden;background:#0e0c1a;touch-action:none;
+ --u:4px;--st:0px;--sb:0px;--sl:0px;--sr:0px;
+ opacity:0;transition:opacity .8s ease;contain:layout paint;animation:stagein .05s linear 2.8s forwards}
+@supports (top:env(safe-area-inset-top)){.stage,.static{--st:env(safe-area-inset-top);--sb:env(safe-area-inset-bottom);--sl:env(safe-area-inset-left);--sr:env(safe-area-inset-right)}}
+.stage.ready{opacity:1}
+.stage{display:none}
+html.js .stage{display:block}
+@keyframes stagein{to{opacity:1}}
+@media (min-aspect-ratio:3/5){
+ .stage{inset:0;margin:auto;height:min(100vh,980px);width:calc(min(100vh,980px)*9/16);height:min(100dvh,980px);width:calc(min(100dvh,980px)*9/16);border-radius:22px;
+  box-shadow:0 0 0 1px rgba(230,191,106,.2),0 30px 90px rgba(0,0,0,.75),0 0 120px rgba(120,80,200,.12)}
+}
+.scene{position:absolute;inset:0;visibility:hidden;overflow:hidden}
+.scene.vis{visibility:visible}
+.cam{position:absolute;inset:0;transform-origin:50% 50%}
+.world{position:absolute;left:0;top:0;pointer-events:none}
+.pic{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;-webkit-user-drag:none}
+.standin{position:absolute;inset:0;background:radial-gradient(ellipse 70% 38% at 50% 56%,rgba(137,92,190,.42),transparent 70%),radial-gradient(ellipse 120% 60% at 50% 100%,rgba(40,30,80,.8),transparent 70%),linear-gradient(180deg,#0f0d1f 0%,#1b1740 52%,#0d0b1b 100%);overflow:hidden}
+.standin i{position:absolute;border-radius:50%;background:radial-gradient(circle,#fff0c0,rgba(246,217,138,.0) 70%)}
+.standin .big{position:absolute;left:50%;top:56%;width:calc(var(--u)*34);height:calc(var(--u)*34);transform:translate(-50%,-50%);color:#f0c968;filter:drop-shadow(0 0 18px rgba(255,190,80,.55));opacity:.8}
+.ring{position:absolute;pointer-events:none}
+.ring b{position:absolute;inset:-4%;border:calc(var(--u)*.5) solid rgba(255,214,120,.9);border-radius:inherit;box-shadow:0 0 calc(var(--u)*3) rgba(255,190,80,.75),inset 0 0 calc(var(--u)*3) rgba(255,190,80,.4);animation:pulse 2.4s ease-out infinite;opacity:0}
+.ring b:nth-child(2){animation-delay:1.2s}
+@keyframes pulse{0%{transform:scale(.9);opacity:0}18%{opacity:.95}100%{transform:scale(1.2);opacity:0}}
+.scene.go .ring{display:none}
+.txt,.frame{position:absolute;inset:0;pointer-events:none}
+.band{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 7%}
+.top{top:calc(var(--st) + 7*var(--u))}
+.cover .top{top:calc(var(--st) + 13*var(--u))}
+.t1{font-family:'Lalezar','Vazirmatn','Tahoma','Arial',sans-serif;line-height:1.12;padding:0 .08em;display:inline-block;
+ background:linear-gradient(180deg,#fff6da 0%,#f6d98a 42%,#d9a947 76%,#99692a 100%);-webkit-background-clip:text;background-clip:text;color:#f6d98a;
+ filter:drop-shadow(0 0 calc(var(--u)*1.6) rgba(255,196,90,.38)) drop-shadow(0 3px 2px rgba(0,0,0,.55))}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){.t1{color:transparent}}
+.t2{font-weight:700;line-height:1.2;color:var(--cream);text-shadow:0 0 calc(var(--u)*1.2) rgba(255,205,120,.35),0 2px 3px rgba(0,0,0,.6)}
+.school{display:flex;justify-content:center;align-items:center;color:#efd79c;font-weight:600;line-height:1.3;text-shadow:0 2px 3px rgba(0,0,0,.6);font-size:calc(var(--u)*4.4);width:100%}
+.school>*{margin:0 calc(var(--u)*.8)}
+.rule>*{margin:0 calc(var(--u)*.7)}
+.counter>*{margin:0 calc(var(--u)*1.1)}
+.pill>*{margin:0 calc(var(--u)*1)}
+.hud>*{margin:0 calc(var(--u)*.85)}
+.school i{display:block;height:2px;flex:1;max-width:calc(var(--u)*18);background:linear-gradient(90deg,transparent,var(--line))}
+.school i:last-child{transform:scaleX(-1)}
+.school em{display:block;width:calc(var(--u)*1.3);height:calc(var(--u)*1.3);transform:rotate(45deg);background:var(--line);flex:none}
+.cover .t1{white-space:nowrap;font-size:calc(var(--u)*15.5);margin-top:calc(var(--u)*1.6)}
+.cover .t2{font-size:calc(var(--u)*8);margin-top:calc(var(--u)*.4)}
+.topic .gbig{width:calc(var(--u)*7);height:calc(var(--u)*7);color:#efc968;filter:drop-shadow(0 0 calc(var(--u)*1.4) rgba(255,190,80,.6))}
+.rule{display:flex;align-items:center;margin:calc(var(--u)*1.3) 0 calc(var(--u)*1.1);width:calc(var(--u)*46)}
+.rule i{flex:1;height:2px;background:linear-gradient(90deg,transparent,var(--line))}
+.rule i:last-child{transform:scaleX(-1)}
+.rule em{width:calc(var(--u)*1.2);height:calc(var(--u)*1.2);transform:rotate(45deg);background:var(--line);flex:none}
+.topic h2{font-weight:400;font-size:calc(var(--u)*10);max-width:88%;text-wrap:balance}
+.counter{display:flex;margin-top:calc(var(--u)*1.3);direction:rtl}
+.counter span{width:calc(var(--u)*3.4);height:calc(var(--u)*3.4);color:#efc968;opacity:.28}
+.counter span.on{opacity:1;filter:drop-shadow(0 0 calc(var(--u)*.9) rgba(255,190,80,.8))}
+svg{display:block;width:100%;height:100%}
+.brand{position:absolute;left:50%;width:calc(var(--u)*11.5);height:auto;transform:translateX(-50%);opacity:.7}
+.cover .brand{bottom:calc(var(--sb) + 11.5*var(--u))}
+.contact .brand{bottom:calc(var(--sb) + 8.4*var(--u));width:calc(var(--u)*11.5)}
+.contact .top{top:calc(var(--st) + 7*var(--u))}
+.contact .t1{white-space:nowrap;font-size:calc(var(--u)*13.5)}
+.contact .t2{font-size:calc(var(--u)*6.8);margin-top:calc(var(--u)*.4)}
+.panel{position:absolute;left:7%;right:7%;bottom:calc(var(--sb) + 15*var(--u));display:flex;flex-direction:column;align-items:center;text-align:center;
+ border-top:2px solid var(--line);border-bottom:2px solid var(--line);padding:calc(var(--u)*2.4) 0 calc(var(--u)*2.6);
+ background:linear-gradient(180deg,rgba(10,8,22,.7),rgba(10,8,22,.82) 40%,rgba(10,8,22,.82) 100%);box-shadow:0 0 calc(var(--u)*5) calc(var(--u)*3) rgba(10,8,22,.7)}
+.panel .lab{color:var(--line);font-weight:600;font-size:calc(var(--u)*3.6);line-height:1.2}
+.panel .val{color:var(--cream);font-weight:700;font-size:calc(var(--u)*5);line-height:1.3;margin-top:calc(var(--u)*.7);text-shadow:0 2px 4px rgba(0,0,0,.7)}
+.panel .lab+.val+.lab{margin-top:calc(var(--u)*2)}
+.pill{pointer-events:auto;margin-top:calc(var(--u)*1.2);display:inline-flex;align-items:center;padding:calc(var(--u)*1.7) calc(var(--u)*4.4);border-radius:999px;text-decoration:none;color:#2a1a05;
+ background:linear-gradient(180deg,#fff0bd,#f6d98a 45%,#d9a947);box-shadow:0 0 calc(var(--u)*3.4) rgba(255,196,90,.55),0 3px 8px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.7)}
+.pill svg{width:calc(var(--u)*5);height:calc(var(--u)*5);flex:none}
+.pill .ph{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap;font-weight:800;font-size:calc(var(--u)*6.2);line-height:1.15}
+.pill:focus-visible{outline:calc(var(--u)*.9) solid #fff6da;outline-offset:calc(var(--u)*.8)}
+@supports not selector(:focus-visible){.pill:focus{outline:calc(var(--u)*.9) solid #fff6da;outline-offset:calc(var(--u)*.8)}}
+.fr{position:absolute;width:calc(var(--u)*11);height:calc(var(--u)*11);color:var(--line);opacity:.9}
+.fr.a{top:calc(var(--st) + 3.4*var(--u));left:calc(var(--sl) + 3.4*var(--u))}
+.fr.b{top:calc(var(--st) + 3.4*var(--u));right:calc(var(--sr) + 3.4*var(--u));transform:scaleX(-1)}
+.fr.c{bottom:calc(var(--sb) + 3.4*var(--u));left:calc(var(--sl) + 3.4*var(--u));transform:scaleY(-1)}
+.fr.d{bottom:calc(var(--sb) + 3.4*var(--u));right:calc(var(--sr) + 3.4*var(--u));transform:scale(-1,-1)}
+#bloom,#rim,#fx{position:absolute;pointer-events:none}
+#bloom{inset:0;opacity:0;z-index:5}
+#rim{opacity:0;z-index:4;border:calc(var(--u)*.45) solid rgba(255,226,150,.95);box-shadow:0 0 calc(var(--u)*4) rgba(255,200,100,.9),inset 0 0 calc(var(--u)*4) rgba(255,200,100,.6)}
+#fx{z-index:6;left:0;top:0;width:100%;height:100%}
+.hud{z-index:7;position:absolute;left:0;right:0;bottom:calc(var(--sb) + 3.9*var(--u));display:flex;justify-content:center;align-items:center;direction:rtl;pointer-events:none}
+.hud .m{width:calc(var(--u)*1.2);height:calc(var(--u)*1.2);background:var(--line);transform:rotate(45deg);opacity:.32;transition:transform .5s,opacity .5s,box-shadow .5s}
+.hud .m.on{opacity:1;transform:rotate(45deg) scale(1.5);box-shadow:0 0 calc(var(--u)*1.4) rgba(255,190,80,.9)}
+.chev{z-index:7;position:absolute;bottom:calc(var(--sb) + 3.2*var(--u));width:calc(var(--u)*3);height:calc(var(--u)*3);color:var(--line);opacity:.4;pointer-events:none}
+.chev.f{left:calc(var(--sl) + 17*var(--u));animation:nf 2.6s ease-in-out infinite}
+.chev.r{right:calc(var(--sr) + 17*var(--u));opacity:.22;animation:nr 2.6s ease-in-out infinite}
+@keyframes nf{50%{transform:translateX(calc(var(--u)*-.9));opacity:.7}}
+@keyframes nr{50%{transform:translateX(calc(var(--u)*.9));opacity:.4}}
+.dbg{position:absolute;pointer-events:none;border:2px dashed #3ff;box-shadow:0 0 0 1px #000}
+.dbgs{position:absolute;inset:0;pointer-events:none;border:2px dashed #f3f}
+.dbgs::after{content:'';position:absolute;top:0;bottom:0;right:0;width:26%;background:rgba(255,0,0,.12);border-left:2px dashed #f66}
+@media (prefers-reduced-motion:reduce){.ring b,.chev{animation:none}.ring b{opacity:.7}}
+
+/* ---- static (no-JavaScript) layer ---- */
+.static{display:block;--u:1vw;--st:0px;--sb:0px;--sl:0px;--sr:0px;background:#0b0a14}
+@supports (width:min(1px,2px)){.static{--u:min(1vw,.5625vh)}}
+html.js .static{display:none}
+.slide{position:relative;height:100vh;height:100dvh;overflow:hidden;scroll-snap-align:start;scroll-snap-stop:always;background:#0e0c1a}
+.slide .pic{position:absolute;top:0;left:0;width:100%;height:100%;-o-object-fit:cover;object-fit:cover;transform-origin:var(--ox,50%) var(--oy,50%)}
+.slide .gbig{width:calc(var(--u)*7);height:calc(var(--u)*7);color:#efc968;filter:drop-shadow(0 0 calc(var(--u)*1.4) rgba(255,190,80,.6))}
+.slide .pill{pointer-events:auto}
+.slide .panel{background:linear-gradient(180deg,rgba(10,8,22,.7),rgba(10,8,22,.82) 40%,rgba(10,8,22,.82) 100%)}
+.chv{position:absolute;left:50%;bottom:calc(var(--sb) + 3.6*var(--u));width:calc(var(--u)*5);height:calc(var(--u)*5);margin-left:calc(var(--u)*-2.5);color:var(--line);opacity:.5}
+.slide.cover .brand{bottom:calc(var(--sb) + 11.5*var(--u))}
+@media (prefers-reduced-motion:no-preference){
+ @keyframes breathe{from{transform:scale(1.02)}to{transform:scale(1.09)}}
+ @keyframes rise{from{opacity:0;transform:translateY(calc(var(--u)*2.5))}to{opacity:1;transform:none}}
+ @keyframes chvn{0%,100%{transform:translateY(0);opacity:.25}50%{transform:translateY(calc(var(--u)*1.4));opacity:.85}}
+ .slide .pic{animation:breathe 16s ease-in-out infinite alternate}
+ .slide .band>*,.slide .panel{animation:rise 1.1s ease both}
+ .slide .band>*:nth-child(2){animation-delay:.12s}.slide .band>*:nth-child(3){animation-delay:.24s}.slide .band>*:nth-child(4){animation-delay:.36s}
+ .slide .panel{animation-delay:.3s}
+ .chv{animation:chvn 2.2s ease-in-out infinite}
+}
+@supports (animation-timeline:view()){
+ @media (prefers-reduced-motion:no-preference){
+  @keyframes zin{from{transform:scale(1.4);opacity:.15}to{transform:scale(1.02);opacity:1}}
+  @keyframes zout{from{transform:scale(1.02);opacity:1}to{transform:scale(2.5);opacity:0}}
+  @keyframes tin{from{opacity:0}to{opacity:1}}
+  @keyframes tout{from{opacity:1}to{opacity:0}}
+  .slide .pic{animation:zin linear both,zout linear both;animation-timeline:view(),view();animation-range:entry 0% entry 100%,exit 0% exit 100%}
+  .slide .band,.slide .panel,.slide .brand{animation:tin linear both,tout linear both;animation-timeline:view(),view();animation-range:entry 40% entry 100%,exit 0% exit 45%}
+  .slide .band>*,.slide .panel>*{animation:none}
+ }
+}
+</style>
+<script>
+/* progressive enhancement: html.js turns the interactive stage on; if the engine fails, the static poster shows again */
+(function () {
+  var h = document.documentElement; h.className += ' js';
+  function off() { h.className = h.className.replace(/(^|\s)js(?=\s|$)/g, ''); }
+  function fail() { try { if (!window.__ready) off(); else if (window.__degrade) window.__degrade(); } catch (e) {} }
+  window.onerror = fail;
+  window.addEventListener('unhandledrejection', fail);
+  window.addEventListener('load', function () { if (!window.__nav) off(); });
+  setTimeout(function () { if (!window.__ready) off(); }, 3400);
+})();
+</script>
+</head>
+<body>
+<!--STATIC-->
+<div class="static" id="static">
+<section class="slide cover" id="p1" style="--ox:42.7%;--oy:50.5%">
+<img class="pic" src="assets/img/s1.jpg" alt="">
+<div class="band top"><div class="school"><i></i><em></em><span>آموزشگاه نغمه</span><em></em><i></i></div><div class="t1">کلاس بازیگری</div><div class="t2">کودک و نوجوان</div></div>
+<img class="brand" src="assets/akiloo.png" alt="">
+<div class="fr a"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr b"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr c"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr d"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div>
+<svg class="chv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 L12 16 L19 9"/></svg>
+</section>
+<section class="slide topic" id="p2" style="--ox:55.0%;--oy:55.5%">
+<img class="pic" src="assets/img/s2.jpg" alt="">
+<div class="band top"><div class="gbig"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M24 5 L40 12 V26 C40 36 32 43 24 46 C16 43 8 36 8 26 V12 Z"/><circle cx="24" cy="21" r="5.5"/><path d="M21.5 26 L19.5 36 H28.5 L26.5 26"/></svg></div><div class="rule"><i></i><em></em><i></i></div><h2 class="t1">آشنایی با اصول بازیگری</h2><div class="counter"><span class="on"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M24 5 L40 12 V26 C40 36 32 43 24 46 C16 43 8 36 8 26 V12 Z"/><circle cx="24" cy="21" r="5.5"/><path d="M21.5 26 L19.5 36 H28.5 L26.5 26"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M24 4 L28.5 19.5 L44 24 L28.5 28.5 L24 44 L19.5 28.5 L4 24 L19.5 19.5 Z"/><circle cx="24" cy="24" r="2.2" fill="currentColor"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 38 L9 14 L18 25 L24 9 L30 25 L39 14 L42 38 Z"/><path d="M7 43 H41"/><circle cx="9" cy="11" r="2" fill="currentColor"/><circle cx="24" cy="6" r="2" fill="currentColor"/><circle cx="39" cy="11" r="2" fill="currentColor"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 10 C14 6 34 6 42 10 V24 C42 35 34 44 24 44 C14 44 6 35 6 24 Z"/><path d="M11 21 C14 18 19 19 21 23 C17 25 13 25 11 21 Z M37 21 C34 18 29 19 27 23 C31 25 35 25 37 21 Z" fill="currentColor"/><path d="M16 32 C20 37 28 37 32 32"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M19 9 C19 3 29 3 29 9"/><path d="M15 12 H33 L36 17 H12 Z"/><path d="M13 17 V37 H35 V17"/><path d="M12 37 H36 L38 43 H10 Z"/><path d="M24 33 C19 30 21 25 24 21 C27 25 29 30 24 33 Z" fill="currentColor"/></svg></span></div></div>
+<div class="fr a"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr b"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr c"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr d"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div>
+<svg class="chv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 L12 16 L19 9"/></svg>
+</section>
+<section class="slide topic" id="p3" style="--ox:81.6%;--oy:40.0%">
+<img class="pic" src="assets/img/s3.jpg" alt="">
+<div class="band top"><div class="gbig"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M24 4 L28.5 19.5 L44 24 L28.5 28.5 L24 44 L19.5 28.5 L4 24 L19.5 19.5 Z"/><circle cx="24" cy="24" r="2.2" fill="currentColor"/></svg></div><div class="rule"><i></i><em></em><i></i></div><h2 class="t1">پرورش خلاقیت و تخیل</h2><div class="counter"><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M24 5 L40 12 V26 C40 36 32 43 24 46 C16 43 8 36 8 26 V12 Z"/><circle cx="24" cy="21" r="5.5"/><path d="M21.5 26 L19.5 36 H28.5 L26.5 26"/></svg></span><span class="on"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M24 4 L28.5 19.5 L44 24 L28.5 28.5 L24 44 L19.5 28.5 L4 24 L19.5 19.5 Z"/><circle cx="24" cy="24" r="2.2" fill="currentColor"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 38 L9 14 L18 25 L24 9 L30 25 L39 14 L42 38 Z"/><path d="M7 43 H41"/><circle cx="9" cy="11" r="2" fill="currentColor"/><circle cx="24" cy="6" r="2" fill="currentColor"/><circle cx="39" cy="11" r="2" fill="currentColor"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 10 C14 6 34 6 42 10 V24 C42 35 34 44 24 44 C14 44 6 35 6 24 Z"/><path d="M11 21 C14 18 19 19 21 23 C17 25 13 25 11 21 Z M37 21 C34 18 29 19 27 23 C31 25 35 25 37 21 Z" fill="currentColor"/><path d="M16 32 C20 37 28 37 32 32"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M19 9 C19 3 29 3 29 9"/><path d="M15 12 H33 L36 17 H12 Z"/><path d="M13 17 V37 H35 V17"/><path d="M12 37 H36 L38 43 H10 Z"/><path d="M24 33 C19 30 21 25 24 21 C27 25 29 30 24 33 Z" fill="currentColor"/></svg></span></div></div>
+<div class="fr a"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr b"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr c"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr d"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div>
+<svg class="chv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 L12 16 L19 9"/></svg>
+</section>
+<section class="slide topic" id="p4" style="--ox:50.0%;--oy:54.9%">
+<img class="pic" src="assets/img/s4.jpg" alt="">
+<div class="band top"><div class="gbig"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M6 38 L9 14 L18 25 L24 9 L30 25 L39 14 L42 38 Z"/><path d="M7 43 H41"/><circle cx="9" cy="11" r="2" fill="currentColor"/><circle cx="24" cy="6" r="2" fill="currentColor"/><circle cx="39" cy="11" r="2" fill="currentColor"/></svg></div><div class="rule"><i></i><em></em><i></i></div><h2 class="t1">تقویت اعتماد به نفس و فن بیان</h2><div class="counter"><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M24 5 L40 12 V26 C40 36 32 43 24 46 C16 43 8 36 8 26 V12 Z"/><circle cx="24" cy="21" r="5.5"/><path d="M21.5 26 L19.5 36 H28.5 L26.5 26"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M24 4 L28.5 19.5 L44 24 L28.5 28.5 L24 44 L19.5 28.5 L4 24 L19.5 19.5 Z"/><circle cx="24" cy="24" r="2.2" fill="currentColor"/></svg></span><span class="on"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 38 L9 14 L18 25 L24 9 L30 25 L39 14 L42 38 Z"/><path d="M7 43 H41"/><circle cx="9" cy="11" r="2" fill="currentColor"/><circle cx="24" cy="6" r="2" fill="currentColor"/><circle cx="39" cy="11" r="2" fill="currentColor"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 10 C14 6 34 6 42 10 V24 C42 35 34 44 24 44 C14 44 6 35 6 24 Z"/><path d="M11 21 C14 18 19 19 21 23 C17 25 13 25 11 21 Z M37 21 C34 18 29 19 27 23 C31 25 35 25 37 21 Z" fill="currentColor"/><path d="M16 32 C20 37 28 37 32 32"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M19 9 C19 3 29 3 29 9"/><path d="M15 12 H33 L36 17 H12 Z"/><path d="M13 17 V37 H35 V17"/><path d="M12 37 H36 L38 43 H10 Z"/><path d="M24 33 C19 30 21 25 24 21 C27 25 29 30 24 33 Z" fill="currentColor"/></svg></span></div></div>
+<div class="fr a"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr b"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr c"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr d"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div>
+<svg class="chv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 L12 16 L19 9"/></svg>
+</section>
+<section class="slide topic" id="p5" style="--ox:38.0%;--oy:50.0%">
+<img class="pic" src="assets/img/s5.jpg" alt="">
+<div class="band top"><div class="gbig"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M6 10 C14 6 34 6 42 10 V24 C42 35 34 44 24 44 C14 44 6 35 6 24 Z"/><path d="M11 21 C14 18 19 19 21 23 C17 25 13 25 11 21 Z M37 21 C34 18 29 19 27 23 C31 25 35 25 37 21 Z" fill="currentColor"/><path d="M16 32 C20 37 28 37 32 32"/></svg></div><div class="rule"><i></i><em></em><i></i></div><h2 class="t1">خلق شخصیت و آشنایی با ماسک</h2><div class="counter"><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M24 5 L40 12 V26 C40 36 32 43 24 46 C16 43 8 36 8 26 V12 Z"/><circle cx="24" cy="21" r="5.5"/><path d="M21.5 26 L19.5 36 H28.5 L26.5 26"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M24 4 L28.5 19.5 L44 24 L28.5 28.5 L24 44 L19.5 28.5 L4 24 L19.5 19.5 Z"/><circle cx="24" cy="24" r="2.2" fill="currentColor"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 38 L9 14 L18 25 L24 9 L30 25 L39 14 L42 38 Z"/><path d="M7 43 H41"/><circle cx="9" cy="11" r="2" fill="currentColor"/><circle cx="24" cy="6" r="2" fill="currentColor"/><circle cx="39" cy="11" r="2" fill="currentColor"/></svg></span><span class="on"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 10 C14 6 34 6 42 10 V24 C42 35 34 44 24 44 C14 44 6 35 6 24 Z"/><path d="M11 21 C14 18 19 19 21 23 C17 25 13 25 11 21 Z M37 21 C34 18 29 19 27 23 C31 25 35 25 37 21 Z" fill="currentColor"/><path d="M16 32 C20 37 28 37 32 32"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M19 9 C19 3 29 3 29 9"/><path d="M15 12 H33 L36 17 H12 Z"/><path d="M13 17 V37 H35 V17"/><path d="M12 37 H36 L38 43 H10 Z"/><path d="M24 33 C19 30 21 25 24 21 C27 25 29 30 24 33 Z" fill="currentColor"/></svg></span></div></div>
+<div class="fr a"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr b"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr c"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr d"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div>
+<svg class="chv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 L12 16 L19 9"/></svg>
+</section>
+<section class="slide topic" id="p6" style="--ox:54.2%;--oy:58.1%">
+<img class="pic" src="assets/img/s6.jpg" alt="">
+<div class="band top"><div class="gbig"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M19 9 C19 3 29 3 29 9"/><path d="M15 12 H33 L36 17 H12 Z"/><path d="M13 17 V37 H35 V17"/><path d="M12 37 H36 L38 43 H10 Z"/><path d="M24 33 C19 30 21 25 24 21 C27 25 29 30 24 33 Z" fill="currentColor"/></svg></div><div class="rule"><i></i><em></em><i></i></div><h2 class="t1">کار با بدن، صدا و احساس</h2><div class="counter"><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M24 5 L40 12 V26 C40 36 32 43 24 46 C16 43 8 36 8 26 V12 Z"/><circle cx="24" cy="21" r="5.5"/><path d="M21.5 26 L19.5 36 H28.5 L26.5 26"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M24 4 L28.5 19.5 L44 24 L28.5 28.5 L24 44 L19.5 28.5 L4 24 L19.5 19.5 Z"/><circle cx="24" cy="24" r="2.2" fill="currentColor"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 38 L9 14 L18 25 L24 9 L30 25 L39 14 L42 38 Z"/><path d="M7 43 H41"/><circle cx="9" cy="11" r="2" fill="currentColor"/><circle cx="24" cy="6" r="2" fill="currentColor"/><circle cx="39" cy="11" r="2" fill="currentColor"/></svg></span><span class=""><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 10 C14 6 34 6 42 10 V24 C42 35 34 44 24 44 C14 44 6 35 6 24 Z"/><path d="M11 21 C14 18 19 19 21 23 C17 25 13 25 11 21 Z M37 21 C34 18 29 19 27 23 C31 25 35 25 37 21 Z" fill="currentColor"/><path d="M16 32 C20 37 28 37 32 32"/></svg></span><span class="on"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M19 9 C19 3 29 3 29 9"/><path d="M15 12 H33 L36 17 H12 Z"/><path d="M13 17 V37 H35 V17"/><path d="M12 37 H36 L38 43 H10 Z"/><path d="M24 33 C19 30 21 25 24 21 C27 25 29 30 24 33 Z" fill="currentColor"/></svg></span></div></div>
+<div class="fr a"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr b"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr c"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr d"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div>
+<svg class="chv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 L12 16 L19 9"/></svg>
+</section>
+<section class="slide contact" id="p7" style="--ox:50.0%;--oy:55.0%">
+<img class="pic" src="assets/img/s7.jpg" alt="">
+<div class="band top"><div class="school"><i></i><em></em><span>آموزشگاه نغمه</span><em></em><i></i></div><h2 style="font-weight:400"><span class="t1" style="display:block">کلاس بازیگری</span><span class="t2" style="display:block">کودک و نوجوان</span></h2></div>
+<div class="panel"><div class="lab">آدرس</div><div class="val">اسلام آباد، نبش کوچه عرفان ۶</div><div class="lab">شماره تماس</div><a class="pill" href="tel:09366547056"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><span class="ph">۰۹۳۶ ۶۵۴ ۷۰۵۶</span></a></div>
+<img class="brand" src="assets/akiloo.png" alt="">
+<div class="fr a"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr b"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr c"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div><div class="fr d"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3 H40 M3 3 V40 M9 9 H30 M9 9 V30" opacity=".9"/><path d="M3 .2 L5.8 3 L3 5.8 L.2 3 Z" fill="currentColor" stroke="none"/></svg></div>
+</section>
+</div>
+<!--/STATIC-->
+<main class="stage" id="stage" role="group">
+ <div id="scenes"></div>
+ <div id="bloom"></div><div id="rim"></div><canvas id="fx"></canvas>
+ <div class="hud" id="hud"></div>
+ <svg class="chev f" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5 L8 12 L15 19"/></svg>
+ <svg class="chev r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5 L16 12 L9 19"/></svg>
+</main>
+<script src="assets/scenes.js"></script>
+<script src="assets/engine.js"></script>
+</body>
+</html>
